@@ -121,4 +121,3 @@ missCO2$weightNumber <- as.numeric(gsub("[^0-9.]","",missCO2$weight))
 missCO2
 
 
-# 09-Dataframe-BaiTap.R

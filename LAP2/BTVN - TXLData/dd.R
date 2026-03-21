@@ -221,6 +221,8 @@ d$address <- factor(d$address,
                           levels = c("R", "U"), 
                           labels = c("rural", "urban"))
 
+
+
 # famsize - số thành viên trong gia đình
 summary(factor(d$famsize))
 
